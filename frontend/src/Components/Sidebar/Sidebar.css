@@ -1,0 +1,71 @@
+.sidebar {
+  width: 250px;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
+  border-right: 1px solid #eee;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.compose-button {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  width: 80%;
+  background: linear-gradient(to bottom, #007bff, #539bfa);
+  color: white;
+  border: 2px solid #006eff;
+  padding: 10px 20px;
+  border-radius: 15px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: inset 0 3px 2px rgba(255, 255, 255, 0.4);
+}
+
+.compose-button:hover {
+  background: linear-gradient(to bottom, #3390ff, #0066dd);
+  transform: scale(1.02);
+}
+
+.sidebar-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-nav li {
+  margin: 0;
+}
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 15px;
+  padding: 10px 10px;
+  color: #999;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.sidebar-nav a:hover {
+  color: #4fc3f7;
+}
+
+.sidebar-nav a.selected {
+  color: #333;
+  font-weight: bold;
+  border-left: 4px solid #4fc3f7;
+  background-color: #f5faff;
+}

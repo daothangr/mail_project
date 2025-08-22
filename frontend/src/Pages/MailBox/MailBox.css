@@ -1,0 +1,65 @@
+
+
+.mailbox-title {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.mailbox-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.mail-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.mail-table th {
+  background-color: #f1f3f4;
+  padding: 12px;
+  text-align: left;
+  font-weight: bold;
+  border-bottom: 2px solid #ddd;
+}
+
+.mail-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+.mail-table tbody tr:hover {
+  background-color: #eaf3ff;
+  transform: scale(1.01);
+  cursor: pointer;
+}
+
+.mail-table tr.unread {
+  background-color: #f0f8ff;
+  font-weight: bold;
+}
+
+.sev-icon {
+  display: inline-block;
+  margin-right: 6px;
+  font-size: 14px;
+}
+
+.sev-icon.info {
+  color: #1976d2;
+}
+
+.sev-icon.action {
+  color: #d32f2f;
+}
+
+.empty-msg {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}

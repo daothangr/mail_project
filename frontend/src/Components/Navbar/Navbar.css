@@ -1,0 +1,84 @@
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e7edef;
+  padding: 10px 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Bên trái */
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.menu-icon {
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0.5;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2d10d4;
+  padding: 0px 15px;
+}
+
+
+/* Bên phải */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 0px 50px
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0.3;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 60px;
+  right: 10px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  min-width: 120px;
+  padding: 0.5rem 0;
+}
+
+.dropdown-item {
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdown-item:hover {
+  background-color: #f0f0f0;
+}
+
+.dropdown-menu hr {
+  border: none;
+  height: 1px;
+  background: #bebdc4;
+  margin: 4px auto;     
+  width: 80%;
+}
+

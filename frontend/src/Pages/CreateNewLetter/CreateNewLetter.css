@@ -1,0 +1,87 @@
+.new-email-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.new-email-box {
+    background: #fff;
+    padding: 2rem 3.5rem 2rem 2rem;
+    width: 500px;
+    max-width: 90%;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+    animation: slideUp 0.3s ease-in-out;
+}
+
+@keyframes slideUp {
+from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+to {
+        transform: translateY(0);
+        opacity: 1;
+}
+}
+
+.new-email-box h2 {
+        margin-bottom: 1rem;
+        text-align: center;
+        font-size: 2rem;
+        color: #333;
+        margin-bottom: 30px;
+}
+
+.new-email-form input,
+.new-email-form textarea {
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.new-email-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.actions .close-btn,
+.actions .send-btn {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.actions .close-btn {
+    background-color: #e51b0d;
+    color: white;
+}
+
+.actions .send-btn {
+    background-color: #28af2d;
+    color: white;
+}
+
+.actions .close-btn:hover {
+    background-color: #d32f2f;
+}
+
+.actions .send-btn:hover {
+    background-color: #388e3c;
+}

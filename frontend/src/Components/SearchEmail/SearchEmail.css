@@ -1,0 +1,139 @@
+.simple-search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 10px 40px 10px 36px; 
+  margin: 5px;
+  font-size: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.2s;
+}
+
+.input-wrapper input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #aaa;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.btn-filter-inside {
+  position: absolute;
+  top: 50%;
+  right: -70px;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #007bff;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.btn-filter-inside:hover {
+  background-color: #e7f1ff;
+  border-radius: 4px;
+}
+
+.advanced-search-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.advanced-search-content {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.advanced-search-content h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.advanced-input-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.advanced-input-group input {
+  flex: 1 1 200px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  transition: border-color 0.2s;
+}
+
+.advanced-input-group input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.advanced-btn-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn {
+  padding: 8px 20px;
+  border-radius: 4px;
+  border: none;
+  color: white;
+}
+
+.btn-submit {
+  background-color: #007bff;
+}
+
+.btn-submit:hover {
+  background-color: #0056b3;
+}
+
+.btn-close {
+  background-color: #fd6161;
+}
+
+.btn-close:hover {
+  background-color: #e64d4d;
+}
+
+.date-field label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 4px;
+  padding: 10px
+}
