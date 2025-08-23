@@ -6,13 +6,12 @@ export const useMail = () => useContext(MailContext);
 
 export const MailProvider = ({ children }) => {
     const [emails, setEmails] = useState([]); 
-    const [newMailCount, setNewMailCount] = useState(0); // khi WS báo có thư mới
+    const [newMailCount, setNewMailCount] = useState(0); 
     const ws = useRef(null);
     const [category, setCategory] = useState(null);
 
   const token = localStorage.getItem("auth-token");
 
-  // Kết nối WebSocket để nhận thông báo thư mới
   useEffect(() => {
     if (!token) return;
 
